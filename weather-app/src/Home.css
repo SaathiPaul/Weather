@@ -1,0 +1,161 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+
+.display {
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    height: 676px;
+    width: 470px;
+    /* background: linear-gradient(135deg, #00aefe, #8a5454, #145370); */
+    /* background: linear-gradient(to bottom, #FF9A8B, #FF6A88, #FF99AC); */
+    background: linear-gradient(to bottom, #1E3A8A, #60A5FA);
+
+
+
+    display: inline-block;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 2rem; 
+    border-radius: 23px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);    
+}
+
+.search {
+    padding: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.search input{
+    border: 0;
+    outline: 0;
+    background: #ebfffc;
+    color: #555;
+    padding: 10px 25px;
+    height: 60px;
+    border-radius: 30px;
+    flex: 1;
+    margin-right: 16px;
+    font-size: 18px;
+}
+
+.search button{
+    border: 0;
+    outline: 0;
+    background: #ebfffc;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    cursor: pointer;
+}
+
+.search button:hover{
+    /* background-color: #f4f1f1; */
+    opacity: 80%;
+}
+
+.search input:hover{
+    /* background-color: #f3d9d9; */
+    opacity: 80%;
+}
+
+.search button img{
+    width: 16px;
+}
+
+
+.des {
+    text-align: center;
+    font-size: 1.5rem;
+    margin-top: -8%;
+    margin-bottom: 8%;
+}
+
+.imageContainer{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+.clear {
+    width: 170px;
+    height: auto;    
+}
+
+.temp {
+    margin-top: -10px;
+    text-align: center;
+    font-size: 3.5rem;
+    /* color:#145370; */
+    color: #f9d423;
+}
+
+.name {
+    text-align: center;
+    font-size: 2.8rem;
+}
+
+
+
+.details{
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    margin-top: 30px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.col{
+    display: flex;
+    align-items: center;
+    text-align: left;
+    margin-right: 10px;
+}
+
+.row{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 30px;
+}
+
+.col img{
+    width: 40px;
+    margin-right: 10px;
+}
+
+
+.humidity, .wind, .min_temp , .max_temp{
+    font-size: 28px;
+    margin-top: -6px;
+}
+
+.detailsText {
+    font-size: 16px;
+}
+
+
+
+.error {
+    color: red; 
+    font-size: 16px; 
+    font-weight: bold; 
+    text-align: center; 
+    margin-top: 8px; 
+    background-color: #ffe6e6; 
+    padding: 10px; 
+    border-radius: 5px; 
+    border: 1px solid red; 
+  }
